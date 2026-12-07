@@ -1,0 +1,29 @@
+﻿# Secrets & credentials
+sa_key.json
+.env
+env.yaml
+env_flags.yaml
+env_vars.yaml
+env_vars_test.yaml
+credentials.json
+*.pem
+*.p12
+*.pfx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Excel output files
+*.xlsx
+*.xls
+
+# Node
+node_modules/
+.npm
+
+# OS
+.DS_Store
+Thumbs.db
